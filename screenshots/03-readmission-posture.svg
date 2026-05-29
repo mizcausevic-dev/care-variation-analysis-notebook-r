@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#08101d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#05070c"/>
+  <rect x="48" y="48" width="1504" height="804" rx="30" fill="url(#bg)" stroke="#17324d" stroke-width="2"/>
+  <text x="96" y="118" fill="#ffcc66" font-family="ui-monospace,Consolas,monospace" font-size="26" letter-spacing="6">READMISSION POSTURE</text>
+  <text x="96" y="196" fill="#f2f7ff" font-family="Georgia,Times New Roman,serif" font-size="62" font-weight="700">Follow-up and evidence gaps stay buyer-readable.</text>
+  <text x="96" y="138" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="30">
+    <tspan x="96" dy="0">Readmission posture flags where service</tspan>
+    <tspan x="96" dy="40">lines are drifting outside expected LOS and</tspan>
+    <tspan x="96" dy="40">follow-up guardrails.</tspan>
+  </text>
+  <text x="96" y="292" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="30">
+    <tspan x="96" dy="0">Cardiology transitions: Escalate pathway</tspan>
+    <tspan x="96" dy="40">review, reconcile handoff evidence, and</tspan>
+    <tspan x="96" dy="40">tighten discharge-to-follow-up routing</tspan>
+    <tspan x="96" dy="40">immediately. | Orthopedic surgery: Escalate</tspan>
+    <tspan x="96" dy="40">pathway review, reconcile handoff evidence,</tspan>
+    <tspan x="96" dy="40">and tighten discharge-to-follow-up routing</tspan>
+    <tspan x="96" dy="40">immediately. | Primary care chronic:</tspan>
+    <tspan x="96" dy="40">Escalate pathway review, reconcile handoff</tspan>
+    <tspan x="96" dy="40">evidence, and tighten</tspan>
+    <tspan x="96" dy="40">discharge-to-follow-up routing immediately.</tspan>
+    <tspan x="96" dy="40">| Oncology infusion: Maintain current</tspan>
+    <tspan x="96" dy="40">pathway controls and preserve clean</tspan>
+    <tspan x="96" dy="40">evidence on discharge and follow-up</tspan>
+    <tspan x="96" dy="40">reliability.</tspan>
+  </text>
+</svg>

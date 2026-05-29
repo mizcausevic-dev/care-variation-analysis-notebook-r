@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#08101d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#05070c"/>
+  <rect x="48" y="48" width="1504" height="804" rx="30" fill="url(#bg)" stroke="#17324d" stroke-width="2"/>
+  <text x="96" y="118" fill="#19c7ff" font-family="ui-monospace,Consolas,monospace" font-size="26" letter-spacing="6">CARE VARIATION ANALYSIS NOTEBOOK R</text>
+  <text x="96" y="196" fill="#f2f7ff" font-family="Georgia,Times New Roman,serif" font-size="62" font-weight="700">Care variation notebook for LOS and readmission posture.</text>
+  <text x="96" y="138" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="30">
+    <tspan x="96" dy="0">Total discharges: 643 · average LOS delta:</tspan>
+    <tspan x="96" dy="40">0.8 days · average readmit delta: 2.9</tspan>
+    <tspan x="96" dy="40">points.</tspan>
+  </text>
+  <text x="96" y="292" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="30">
+    <tspan x="96" dy="0">Escalated service lines: Cardiology</tspan>
+    <tspan x="96" dy="40">transitions, Orthopedic surgery, Primary</tspan>
+    <tspan x="96" dy="40">care chronic.</tspan>
+  </text>
+  <text x="96" y="446" fill="#b8c9df" font-family="Segoe UI,Arial,sans-serif" font-size="30">
+    <tspan x="96" dy="0">The operator surface keeps pathway drift,</tspan>
+    <tspan x="96" dy="40">readmission pressure, follow-up</tspan>
+    <tspan x="96" dy="40">reliability, and documentation gaps visible</tspan>
+    <tspan x="96" dy="40">in one proof set.</tspan>
+  </text>
+</svg>
