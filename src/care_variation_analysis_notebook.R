@@ -228,7 +228,7 @@ overview_content <- function(result) {
     cards,
     "</div></section>",
     "<div class=\"quote\"><div class=\"lbl\">Why this matters</div><div class=\"q\">A care-variation notebook becomes monetizable when the same R analysis can support pathway review packets, utilization-performance templates, and embedded service-line evidence work.</div></div>",
-    "<footer><div>discipline · healthcare variation analysis</div><div>focus · los / readmission / follow-up / documentation</div><div>overview snapshot</div></footer>"
+    "<footer><div>discipline · healthcare variation analysis</div><div>focus · los / readmission / follow-up / documentation</div><div>overview snapshot</div><div><a href=\"https://github.com/mizcausevic-dev/\">GitHub</a> · <a href=\"https://www.linkedin.com/in/mirzacausevic/\">LinkedIn</a> · <a href=\"https://kineticgain.com/\">Kinetic Gain</a></div></footer>"
   )
 }
 
