@@ -144,6 +144,17 @@ status_badge <- function(status) {
   sprintf("<span class=\"status %s\">%s</span>", accent, toupper(status))
 }
 
+site_footer <- function(context = "care variation proof surface") {
+  paste0(
+    "<footer>",
+    "<div>", html_escape(context), "</div>",
+    "<div><a href=\"https://care.kineticgain.com/\">care.kineticgain.com</a></div>",
+    "<div><a href=\"https://portfolio.kineticgain.com/\">Portfolio</a> · <a href=\"https://suite.kineticgain.com/\">Suite</a> · <a href=\"https://github.com/mizcausevic-dev/care-variation-analysis-notebook-r\">Repo</a></div>",
+    "<div><a href=\"https://www.linkedin.com/in/mirzacausevic/\">LinkedIn</a> · <a href=\"https://kineticgain.com/\">Kinetic Gain</a></div>",
+    "</footer>"
+  )
+}
+
 row_html <- function(df) {
   pieces <- apply(df, 1, function(row) {
     sprintf(
@@ -227,8 +238,18 @@ overview_content <- function(result) {
     "<section class=\"section\"><div class=\"sh\"><h2>Review queue</h2><div class=\"note\">Modeled remediation sequence</div></div><div class=\"cards\">",
     cards,
     "</div></section>",
+    "<section class=\"section\"><div class=\"sh\"><h2>Product depth</h2><div class=\"note\">SaaS value architecture and GTM posture</div></div><div class=\"cards\">",
+    "<div class=\"card\"><div class=\"eyebrow\">Executive buyer value</div><h3>Where care variation becomes a decision.</h3><p>Leaders can see which service lines are creating avoidable LOS pressure, readmission risk, follow-up leakage, and documentation cleanup work before the issue gets buried in separate quality, finance, and operations decks.</p></div>",
+    "<div class=\"card\"><div class=\"eyebrow\">Technical proof</div><h3>One R analysis path feeds every surface.</h3><p>The same base-R functions generate the metrics, review queue, static pages, sitemap, README assets, and smoke checks. That keeps the public demo reproducible and prevents the dashboard from becoming unsupported marketing copy.</p></div>",
+    "<div class=\"card\"><div class=\"eyebrow\">Commercial motion</div><h3>From proof surface to packaged engagement.</h3><p>This can ladder into service-line variation packets, pathway-review templates, utilization drift briefings, and embedded evidence routing for provider, clinic, payer-partner, or digital-health teams.</p></div>",
+    "</div></section>",
+    "<section class=\"section\"><div class=\"sh\"><h2>What these repos have in common</h2><div class=\"note\">Kinetic Gain operating pattern</div></div><div class=\"cards\">",
+    "<div class=\"card\"><div class=\"eyebrow\">Risk</div><h3>Make drift visible.</h3><p>Each repo turns an ambiguous operating problem into a named risk surface with explicit status, score, owner context, and next-action language.</p></div>",
+    "<div class=\"card\"><div class=\"eyebrow\">Proof</div><h3>Keep evidence close to the decision.</h3><p>The product story, synthetic data contract, validation path, sitemap, screenshots, and generated routes are shipped together so reviewers can inspect both the narrative and the implementation.</p></div>",
+    "<div class=\"card\"><div class=\"eyebrow\">Action</div><h3>Route the next move.</h3><p>The end state is not another dashboard. It is a board-readable, operator-usable control plane that tells teams what to simplify, escalate, remediate, or package next.</p></div>",
+    "</div></section>",
     "<div class=\"quote\"><div class=\"lbl\">Why this matters</div><div class=\"q\">A care-variation notebook becomes monetizable when the same R analysis can support pathway review packets, utilization-performance templates, and embedded service-line evidence work.</div></div>",
-    "<footer><div>discipline · healthcare variation analysis</div><div>focus · los / readmission / follow-up / documentation</div><div>overview snapshot</div><div><a href=\"https://github.com/mizcausevic-dev/\">GitHub</a> · <a href=\"https://www.linkedin.com/in/mirzacausevic/\">LinkedIn</a> · <a href=\"https://kineticgain.com/\">Kinetic Gain</a></div></footer>"
+    site_footer("discipline · healthcare variation analysis")
   )
 }
 
@@ -246,7 +267,8 @@ variation_lane_content <- function(result) {
               html_escape(row[["documentation_gaps"]]),
               status_badge(row[["status"]]))
     }), collapse = ""),
-    "</tbody></table></div></section>"
+    "</tbody></table></div></section>",
+    site_footer("variation lane · service-line ownership")
   )
 }
 
@@ -266,7 +288,8 @@ cohort_matrix_content <- function(result) {
   paste0(
     "<div class=\"topbar\"><div class=\"left\">care variation analysis notebook · cohort matrix</div><div class=\"right\"><div>pathway drift by service line</div></div></div>",
     "<section class=\"hero\"><h1>Cohort drift stays readable for operator review.</h1><p>This route turns statistical drift into service-line-specific action cues teams can use for care operations reviews, utilization briefings, and documentation cleanup packets.</p><div class=\"notice\">Synthetic demonstration data only. No real patient data is included.</div></section>",
-    "<section class=\"section\"><div class=\"cards\">", lines, "</div></section>"
+    "<section class=\"section\"><div class=\"cards\">", lines, "</div></section>",
+    site_footer("cohort matrix · pathway drift")
   )
 }
 
@@ -282,7 +305,8 @@ readmission_posture_content <- function(result) {
   paste0(
     "<div class=\"topbar\"><div class=\"left\">care variation analysis notebook · readmission posture</div><div class=\"right\"><div>review queue and pathway evidence</div></div></div>",
     "<section class=\"hero\"><h1>Readmission and follow-up drift stay auditable.</h1><p>The posture route shows which service lines need immediate variation review and where handoff evidence should tighten before leadership turns the drift into a permanent operating pattern.</p><div class=\"notice\">This is readiness and evidence posture only. It does not claim regulatory compliance or clinical certification.</div></section>",
-    "<section class=\"section\"><div class=\"tablewrap\"><table><thead><tr><th>Service line</th><th>Variation score</th><th>Recommendation</th></tr></thead><tbody>", rows, "</tbody></table></div></section>"
+    "<section class=\"section\"><div class=\"tablewrap\"><table><thead><tr><th>Service line</th><th>Variation score</th><th>Recommendation</th></tr></thead><tbody>", rows, "</tbody></table></div></section>",
+    site_footer("readmission posture · review queue")
   )
 }
 
@@ -294,7 +318,8 @@ verification_content <- function(result) {
     "<div class=\"card\"><div class=\"eyebrow\">Validation</div><h3>R runtime</h3><p>Validated with Rscript demo, tests, site generation, and smoke checks.</p></div>",
     "<div class=\"card\"><div class=\"eyebrow\">Routes</div><h3>Static proof surface</h3><p>/ · /variation-lane/ · /cohort-matrix/ · /readmission-posture/ · /verification/ · /docs/</p></div>",
     "<div class=\"card\"><div class=\"eyebrow\">Commercial path</div><h3>Templates and consulting</h3><p>Template pack planned, with embedded care-ops variation work by engagement.</p></div>",
-    "</div></section>"
+    "</div></section>",
+    site_footer("verification · generated proof")
   )
 }
 
@@ -306,7 +331,8 @@ docs_content <- function(result) {
     "<div class=\"card\"><div class=\"eyebrow\">Tier 1</div><h3>Public proof</h3><p>Open-source variation notebook and static dashboard routes with buyer-readable outputs.</p></div>",
     "<div class=\"card\"><div class=\"eyebrow\">Tier 2</div><h3>Template pack planned</h3><p>Care-variation review packets, utilization drift decks, and service-line review templates.</p></div>",
     "<div class=\"card\"><div class=\"eyebrow\">Tier 4</div><h3>Embedded by engagement</h3><p>Kinetic Gain can adapt the notebook for a care-operations, clinical transformation, or utilization-review team.</p></div>",
-    "</div></section>"
+    "</div></section>",
+    site_footer("docs · healthtech evidence operations")
   )
 }
 
